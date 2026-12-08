@@ -579,9 +579,9 @@ body {
 
 
 ## OUTPUT
+![alt text](<React_Calci-main/Screenshot 2026-12-05 133408.png>)
 
-![alt text](<Screenshot 2026-12-05 133408.png>)
-![alt text](<Screenshot 2026-12-05 133426.png>)
-![alt text](<Screenshot 2026-12-05 133440.png>)
+![alt text](<React_Calci-main/Screenshot 2026-12-05 133426.png>)
+![alt text](<React_Calci-main/Screenshot 2026-12-05 133440.png>)
 ## RESULT
 The program for developing a simple calculator in React.js is executed successfully.
